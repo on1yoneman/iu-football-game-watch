@@ -1,0 +1,83 @@
+name: Game Watch browser audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['public/**', '.github/workflows/game-watch-browser.yml']
+permissions:
+  contents: read
+concurrency:
+  group: game-watch-browser
+  cancel-in-progress: false
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Live audit and report capture
+        run: |
+          mkdir -p browser-evidence
+          node --input-type=module <<'JS'
+          import {chromium, devices} from 'playwright';
+          import fs from 'node:fs/promises';
+          import assert from 'node:assert/strict';
+          const browser=await chromium.launch();
+          const failures=[];
+          const base='https://iu-football-game.hatchable.site';
+          for(const [name,options] of [['desktop',{viewport:{width:1440,height:900}}],['mobile',devices['iPhone 13']]]){
+            const context=await browser.newContext(options);
+            const page=await context.newPage();
+            const errors=[];
+            page.on('pageerror',e=>errors.push(String(e)));
+            try{
+              for(const pass of name==='desktop'?['fresh','returning']:['fresh']){
+                const response=await page.goto(base+'/?audit=1',{waitUntil:'domcontentloaded',timeout:30000});
+                assert(response?.ok(),'Live HTTP failure');
+                await page.waitForFunction(()=>window.__siteAudit!==undefined,{},{timeout:30000});
+                const audit=await page.evaluate(()=>window.__siteAudit);
+                console.log(name,pass,JSON.stringify(audit));
+                await fs.writeFile('browser-evidence/'+name+'-'+pass+'.json',JSON.stringify(audit,null,2));
+                assert(audit.ok===true && audit.checks.length>0,'Site quality gate failed');
+                assert((await page.locator('#site-audit-results').innerText()).includes('AUDIT PASSED'));
+                const tabs=await page.locator('a.tab').evaluateAll(a=>a.map(x=>x.getAttribute('href')));
+                assert.equal(tabs.length,6);
+                for(const target of tabs){
+                  await page.locator('a.tab[href="'+target+'"]').click();
+                  await page.locator(target).waitFor({state:'visible'});
+                  await page.screenshot({path:'browser-evidence/'+name+'-'+pass+'-'+target.slice(1)+'.png'});
+                }
+                assert.equal(errors.length,0,errors.join('\n'));
+              }
+            }catch(e){failures.push(name+': '+e);await page.screenshot({path:'browser-evidence/'+name+'-failure.png'}).catch(()=>{});}
+            await context.close();
+          }
+          const page=await browser.newPage();
+          try{
+            await page.goto('https://bigten.org/sports/2026/9/10/FB_Availability_Reports.aspx',{waitUntil:'domcontentloaded',timeout:30000});
+            await page.waitForTimeout(15000);
+            const frames=[];
+            for(const [i,frame] of page.frames().entries()){
+              const text=await frame.locator('body').innerText({timeout:5000}).catch(()=> '');
+              frames.push({url:frame.url(),text});
+              const el=await frame.frameElement().catch(()=>null);
+              if(el) await el.screenshot({path:'browser-evidence/report-frame-'+i+'.png',timeout:5000}).catch(()=>{});
+            }
+            await fs.writeFile('browser-evidence/report-frames.json',JSON.stringify(frames,null,2));
+            await page.screenshot({path:'browser-evidence/report.png',fullPage:true});
+            console.log('Report capture (not proof of current dated report):',JSON.stringify(frames));
+          }catch(e){failures.push('Report capture: '+e);}
+          await browser.close();
+          assert.equal(failures.length,0,failures.join('\n'));
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-evidence
+          path: browser-evidence/
+          retention-days: 7
