@@ -24,7 +24,9 @@
   const ids=all('[id]').map(e=>e.id);check('Unique IDs',new Set(ids).size===ids.length);
   const names=all('.opponent-watch .note strong');check('Current watchlist only',value('#opponent-watch-title').includes(cfg.opponent)&&names.length>=4&&names.length===cfg.watch.length&&cfg.watch.every(n=>names.some(e=>e.textContent.includes(n))));
   const reports=q=>all(q+' .note').map(e=>e.textContent);
-  check('Official report matches both displays',['#injuries','#availability-impact-update'].every(q=>JSON.stringify(reports(q))===JSON.stringify(cfg.availability)));
+  check('Latest report matches current display',JSON.stringify(reports('#injuries'))===JSON.stringify(cfg.availability));
+  check('Initial report preserved in historical update',JSON.stringify(reports('#availability-impact-update'))===JSON.stringify(cfg.initialAvailability));
+  check('Latest tactical update matches current Wyatt status',value('#latest-availability-update').includes('probable') && cfg.availability.some(s=>s.includes('Probable · DL #18 Kellan Wyatt')));
   check('Dated separate impact update',value('#availability-impact-update').includes('Dec. 2') && !document.querySelector('#original-feature #availability-impact-update'));
   check('Original tactical feature',value('#original-feature').split(/\s+/).length>400);
   check('Forecast reproduces both totals',[[32,17,33.5,12.9],[29.2,13.8,29.7,10.6]].every(([a,b,c,d])=>value('#forecast').includes((.6*(a+b)/2+.4*(c+d)/2).toFixed(2))));
