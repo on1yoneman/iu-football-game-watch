@@ -1,19 +1,25 @@
 # IU Football Game Watch
 
-Source snapshot of the IU Football Game Watch project hosted on Hatchable at
-https://iu-football-game.hatchable.site. The initial files match Hatchable
-deployment version 9 (September 15, 2026).
+Live site: https://iu-football-game-watch.bjmcginnis-fb1.workers.dev
 
-## Files
+Cloudflare Workers serves the site as static assets on the Free plan. The former
+Hatchable site is an unchanged archive. This repository remains the source of
+record. A GitHub push by itself does not publish the site.
 
-- `public/index.html` — mobile roster, depth charts, injuries, stats, and schedule
-- `public/player-bios.js` — adds player bio links to the roster
-- `api/player-bios.js` — Hatchable server function that finds player bios on the IU roster
+## Publish an edition
 
-Hatchable remains the live host. Changes pushed to this repository alone do not
-update the website. To publish a change, update the Hatchable project and deploy
-it there, then save the same files here. The `api/` file uses Hatchable's runtime;
-GitHub Pages cannot run it as-is.
+1. Prepare and test the five files from `public/`: `index.html`,
+   `design-update.js`, `game-data.js`, `quality-gate.js`, and
+   `snap-history.json`. Player names link directly to IU Athletics;
+   the historical Hatchable `api/` directory is not part of the upload.
+2. Use the existing Cloudflare Worker `iu-football-game-watch` to deploy
+   the static assets, with no Worker script, paid add-on, or new route.
+3. Compare all five served files byte-for-byte with the release candidate.
+   Run `/?audit=1` on the live site, click all six tabs on desktop and mobile,
+   and check snap history, roster links, returning visitors and browser errors.
+4. Fast-forward `main` to the deployed source only after verifying the site.
+   Record the Cloudflare version and Git commit. The GitHub audit checks the
+   live site; it does not deploy it.
 
-The `AGENTS.md` returned by Hatchable is a generated platform guide, not a
-project source file, so it is not included here.
+The historical Hatchable deployment-parity script applies only to that
+archive. Do not use the legacy Hatchable publisher to release to Cloudflare.

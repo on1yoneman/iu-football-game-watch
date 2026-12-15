@@ -29,7 +29,7 @@ jobs:
           import assert from 'node:assert/strict';
           const browser=await chromium.launch();
           const failures=[];
-          const base='https://iu-football-game.hatchable.site';
+          const base='https://iu-football-game-watch.bjmcginnis-fb1.workers.dev';
           for(const [name,options] of [['desktop',{viewport:{width:1440,height:900}}],['mobile',devices['iPhone 13']]]){
             const context=await browser.newContext(options);
             const page=await context.newPage();
