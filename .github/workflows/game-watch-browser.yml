@@ -20,7 +20,7 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false playwright@1.56.1
       - run: npx playwright install --with-deps chromium
-      - name: Live audit and report capture
+      - name: Live-site browser audit
         run: |
           mkdir -p browser-evidence
           node --input-type=module <<'JS'
@@ -57,21 +57,6 @@ jobs:
             }catch(e){failures.push(name+': '+e);await page.screenshot({path:'browser-evidence/'+name+'-failure.png'}).catch(()=>{});}
             await context.close();
           }
-          const page=await browser.newPage();
-          try{
-            await page.goto('https://bigten.org/sports/2026/9/10/FB_Availability_Reports.aspx',{waitUntil:'domcontentloaded',timeout:30000});
-            await page.waitForTimeout(15000);
-            const frames=[];
-            for(const [i,frame] of page.frames().entries()){
-              const text=await frame.locator('body').innerText({timeout:5000}).catch(()=> '');
-              frames.push({url:frame.url(),text});
-              const el=await frame.frameElement().catch(()=>null);
-              if(el) await el.screenshot({path:'browser-evidence/report-frame-'+i+'.png',timeout:5000}).catch(()=>{});
-            }
-            await fs.writeFile('browser-evidence/report-frames.json',JSON.stringify(frames,null,2));
-            await page.screenshot({path:'browser-evidence/report.png',fullPage:true});
-            console.log('Report capture (not proof of current dated report):',JSON.stringify(frames));
-          }catch(e){failures.push('Report capture: '+e);}
           await browser.close();
           assert.equal(failures.length,0,failures.join('\n'));
           JS
