@@ -1,0 +1,30 @@
+{
+  "published": "2026-12-15",
+  "title": "Win first down, or let BYU dictate the game",
+  "story": [
+    "The two offenses score at almost identical rates, but they get there differently. BYU converts 51.6% of third downs to Indiana’s 37.0%; the Hoosiers answer with 94.3 rushing yards allowed per game and a +0.69 turnover margin. In Provo, the critical exchange is whether Indiana’s front can hold its gaps against LJ Martin without spending the safety who protects against Legend Glasker. Early Downs’ charting makes the tradeoff concrete: IU rates well at stuffing runs and limiting gains at the second level, but BYU rates better at turning a crease into an explosive play.",
+    "Indiana’s best answer starts with the edge setting a firm boundary against Bear Bachmeier’s keeper and the linebackers fitting inside out. On passing downs, Bryant Haines can show pressure through an inside gap and send four from a different look, but somebody still has to own the escape lane. If Indiana’s rush runs past Bachmeier or a safety commits too early, he can flip the leverage with his legs or find Glasker behind it. When BYU adds Walker Lyons to the formation, the same conflict moves inside: respect the extra blocking surface without clearing the intermediate window. Make the Cougars sustain the drive. IU’s red-zone defense allowed scores on only 73.5% of trips.",
+    "The offensive plan cannot simply be to replay the UCLA game. Lee Beebe Jr. and Turbo Richard combined for 182 rushing yards in the championship, but BYU has allowed 114.8 rushing yards per game. Open with enough short passing and motion to read the leverage of safety Faletau Satuala, then use the same backfield looks to find Charlie Becker and Nick Marsh on play-action. Showing the same formation and changing the answer gives Hoover a way to punish a safety stepping downhill without needing a home-run run on first down.",
+    "BYU’s passing-down success-rate edge in Early Downs’ charting argues against relying on third-and-long to find Becker. Give the tackle help when Bodie Schoonover can attack an obvious pass set. If BYU keeps both safeties deep, take the throw underneath, get to third-and-manageable and force the Cougars to tackle in space. If BYU triggers Satuala into the run fit early, that is the opportunity to challenge the lanes he vacates. If the pocket compresses inside, shift the launch point or use a back in protection rather than expect the same personnel to hold up on a series of long dropbacks.",
+    "Indiana’s route to a win is an offense that stays out of bad downs, a defense that makes Bachmeier read the coverage after the snap and a special-teams unit that keeps the field long. BYU’s route is a handful of explosive plays in a matchup Early Downs projects to run below average in total snaps. A short field or a failed red-zone series could decide it. These are projected counters drawn from the linked reporting and charting, not claims from an independent film review."
+  ],
+  "players": [
+    {"name":"Bear Bachmeier","number":47,"position":"QB","stats":"206-of-327, 2,631 passing yards, 17 TD, 8 INT; 569 rushing yards and 13 TD.","why":"Account for the keeper and scramble before using spill pressure or committing an extra rusher."},
+    {"name":"LJ Martin","number":4,"position":"RB","stats":"99 carries, 655 yards and 6 TD; 116 yards on 17 carries against Cincinnati.","why":"Keep backside pursuit disciplined so his cutback has nowhere to go."},
+    {"name":"Legend Glasker","number":1,"position":"WR","stats":"55 catches, 896 yards and 7 TD.","why":"A safety triggering on the run can leave the corner isolated on a deep crosser or go route."},
+    {"name":"Faletau Satuala","number":11,"position":"S","stats":"61 tackles, 5 tackles for loss and 1 INT.","why":"His downhill speed can turn a promising early-down run into a bad down; use motion to see his leverage."},
+    {"name":"Bodie Schoonover","number":48,"position":"DE","stats":"4 sacks, including 2 against Baylor.","why":"Give the tackle help on long downs rather than ask Hoover to work through repeated late-pocket throws."}
+  ],
+  "forecast": {"indiana":{"pf":31.9,"pa":14.4,"rating":22.9},"opponent":{"pf":31.7,"pa":18.7,"rating":20.5},"rawWeight":0.6,"homeMargin":3,"cutoff":"December 15; Indiana 13 games, BYU 12"},
+  "sources": [
+    ["Indiana official game notes","https://static.iuhoosiers.com/custompages/PDF/fb/2026/26-12-18-Notes_at_BYU.pdf#page=6"],
+    ["BYU official game week","https://byucougars.com/news/2026/12/14/byu-football-game-week-2026-cfp-first-round-byu-vs-indiana"],
+    ["BYU official roster","https://byucougars.com/sports/football/roster/season/2026"],
+    ["Early Downs matchup charting and aggregate SP+","https://earlydowns.com/cfb/2026/week-16/iu-at-byu/"],
+    ["Indiana coach media availability","https://iuhoosiers.com/news/2026/12/14/football-media-monday-byu"],
+    ["Deseret News: Riley Nelson’s matchup analysis","https://www.deseret.com/sports/2026/12/09/riley-nelson-previews-byu-indiana-college-football-playoff-game/"],
+    ["Hoosier Huddle matchup discussion","https://hoosierhuddle.com/2026/12/14/the-point-after-w-andy-graham-college-football-playoff-preview-iu-at-byu/"],
+    ["BYU vs. Cincinnati","https://byucougars.com/news/2026/11/28/byu-vs-uc-112826"],
+    ["BYU vs. Baylor","https://byucougars.com/news/2026/11/14/byu-vs-baylor-111426"]
+  ]
+}

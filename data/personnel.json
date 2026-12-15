@@ -1,0 +1,45 @@
+{
+  "asOf": "2026-12-05",
+  "rosterAsOf": "2026-12-02",
+  "source": "https://static.iuhoosiers.com/custompages/PDF/fb/2026/26-12-18-Notes_at_BYU.pdf",
+  "charting": "https://www.thedailyhoosier.com/snap-counts-and-position-notes-from-iu-footballs-big-ten-championship-win-over-ucla/",
+  "offense": {
+    "groups": {
+      "QB": ["Josh Hoover"], "RB": ["Lee Beebe Jr.", "Turbo Richard", "Khobie Martin"],
+      "WR": ["Charlie Becker", "Nick Marsh", "Tyler Morris", "Shazz Preston"], "TE": ["Brock Schott", "Trevor Gibbs"],
+      "LT": ["Carter Smith"], "LG": ["Drew Evans"], "Interior OL": ["Baylor Wilkin"], "RG": ["Austin Leibfried"], "RT": ["Adedamola Ajani"]
+    },
+    "observations": [
+      "Indiana leaned on two-tight-end sets. Brock Schott played 47 of 67 charted snaps and Trevor Gibbs played 42.",
+      "Left tackle Carter Smith and left guard Drew Evans played all 67 charted snaps, as did Austin Leibfried, Baylor Wilkin and Adedamola Ajani. Indiana leaned left on the ground when pressure threatened through the middle.",
+      "Josh Hoover attempted 13 passes. Beebe and Richard combined for 35 carries and 182 yards; Tyler Morris turned his only reception into a 43-yard touchdown."
+    ],
+    "stats": {
+      "Passing": "Josh Hoover: 156-of-254, 2,380 yards, 25 TD and 2 INT. Grant Wilson: 38-of-65, 654 yards, 6 TD and 1 INT.",
+      "Rushing": "Lee Beebe Jr.: 194 carries, 1,012 yards and 5 TD. Turbo Richard: 138 carries, 877 yards and 7 TD.",
+      "Receiving": "Charlie Becker: 67 catches, 1,293 yards and 14 TD. Nick Marsh: 49 catches, 858 yards and 10 TD.",
+      "Team": "410.8 total yards and 31.9 points per game. Third down: 37.0%."
+    },
+    "specialTeams": {
+      "Placekicking": "Nico Radicic handles standard placekicking; Paddy McAteer handles kickoffs and long attempts. McAteer made a school-record 60-yarder against Minnesota.",
+      "UCLA result": "Josh Burnham blocked a punt in the championship."
+    }
+  },
+  "defense": {
+    "groups": {
+      "Edge": ["Stephen Daley", "Tobi Osunsanmi", "Kellan Wyatt", "Josh Burnham"], "DT": ["Mario Landino", "Tyrique Tucker", "Blake Smythe", "Joe Hjelle"],
+      "LB": ["Isaiah Jones", "Rolijah Hardy", "Jacob Savage"], "CB": ["Jamari Sharpe", "Ryland Gandy"],
+      "Rover / safety": ["Byron Baldwin Jr.", "Amare Ferrell", "Preston Zachman", "Quan Sanks"]
+    },
+    "observations": [
+      "Jamari Sharpe and Ryland Gandy started at corner and played 65 and 64 charted snaps, respectively. Gandy had three breakups. Exact field and boundary alignment counts were not verified.",
+      "Stephen Daley recorded two sacks and forced a fumble. Kellan Wyatt returned for 24 defensive snaps and recorded a tackle for loss and a breakup.",
+      "Isaiah Jones and Rolijah Hardy played 65 and 62 snaps. Jones returned a fumble for a score; Amare Ferrell intercepted a fourth-quarter pass."
+    ],
+    "stats": {
+      "Team": "291.5 yards and 14.4 points allowed per game.",
+      "Run defense": "94.3 yards allowed per game. Opponents converted 30.4% of third downs and scored on 73.5% of red-zone trips.",
+      "Turnovers": "14 interceptions and 3 fumble recoveries; +0.69 turnover margin per game."
+    }
+  }
+}

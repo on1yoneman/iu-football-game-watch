@@ -2,6 +2,6 @@
   "name": "iu-football-game-watch",
   "compatibility_date": "2026-12-15",
   "assets": {
-    "directory": "./public"
+    "directory": "./dist"
   }
 }

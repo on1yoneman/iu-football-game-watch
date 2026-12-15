@@ -26,14 +26,25 @@
   const names=all('.opponent-watch .note strong');check('Current watchlist only',value('#opponent-watch-title').includes(cfg.opponent)&&names.length>=4&&names.length===cfg.watch.length&&cfg.watch.every(n=>names.some(e=>e.textContent.includes(n))));
   const reports=q=>all(q+' .note').map(e=>e.textContent);
   check('Latest report matches current display',JSON.stringify(reports('#injuries'))===JSON.stringify(cfg.availability));
-  check('Initial report preserved in historical update',JSON.stringify(reports('#availability-impact-update'))===JSON.stringify(cfg.initialAvailability));
-  check('Latest report provenance and separate update', document.querySelector('#injuries')?.dataset.reportStage===cfg.reportStage && document.querySelector('#injuries')?.dataset.reportDate===cfg.reportDate && !!document.querySelector('#latest-availability-update a[href]') && !document.querySelector('#original-feature #latest-availability-update'));
-  check('Dated separate impact update',value('#availability-impact-update').includes('Dec. 2') && !document.querySelector('#original-feature #availability-impact-update'));
+  if(cfg.edition){
+    check('Report date and source',document.querySelector('#injuries')?.dataset.reportStage===cfg.reportStage && document.querySelector('#injuries')?.dataset.reportDate===cfg.reportDate && !!document.querySelector('#injuries a[href]'));
+    check('Report is verified or clearly marked unavailable',cfg.reportStage==='unverified'?cfg.availability.length===0&&value('#injuries').includes('not yet been verified'):!!document.querySelector('#latest-availability-update a[href]'));
+    check('Availability updates preserve the original article',!document.querySelector('#original-feature #latest-availability-update'));
+    const {indiana:i,opponent:o,homeMargin:home,rawWeight:w}=cfg.forecast;
+    const a=(i.pf+o.pa)/2,b=(o.pf+i.pa)/2,c=(a+b)/2,d=(i.rating-o.rating)/2;
+    const score=[w*a+(1-w)*(c+d)-home/2,w*b+(1-w)*(c-d)+home/2];
+    check('Forecast reproduces both totals',score.every(n=>value('#forecast').includes(n.toFixed(2))));
+    check('Revision marker',/^[a-f0-9]{40}$/.test(document.querySelector('meta[name=game-watch-revision]')?.content));
+  }else{
+    check('Initial report preserved in historical update',JSON.stringify(reports('#availability-impact-update'))===JSON.stringify(cfg.initialAvailability));
+    check('Latest report provenance and separate update', !!document.querySelector('#latest-availability-update a[href]') && !document.querySelector('#original-feature #latest-availability-update'));
+    check('Dated separate impact update',value('#availability-impact-update').includes('Dec. 2') && !document.querySelector('#original-feature #availability-impact-update'));
+    check('Forecast reproduces both totals',[[32,17,33.5,12.9],[29.2,13.8,29.7,10.6]].every(([a,b,c,d])=>value('#forecast').includes((.6*(a+b)/2+.4*(c+d)/2).toFixed(2))));
+  }
   check('Original tactical feature',value('#original-feature').split(/\s+/).length>400);
-  check('Forecast reproduces both totals',[[32,17,33.5,12.9],[29.2,13.8,29.7,10.6]].every(([a,b,c,d])=>value('#forecast').includes((.6*(a+b)/2+.4*(c+d)/2).toFixed(2))));
   check('No legacy weekly scripts',!document.querySelector('script[src*="weekly-update"],script[src*="week3-update"]'));
   try {
-    const ledger=await (await fetch('/snap-history.json')).json();
+    const ledger=await (await fetch(document.body.dataset.ledger || '/snap-history.json')).json();
     for(const unit of ['offense','defense']){
       const games=ledger.games.filter(g=>g.unit===unit), denominator=games.reduce((sum,g)=>sum+g.plays,0);
       const cols=all('#'+unit+' .snap-matrix thead a');

@@ -1,0 +1,145 @@
+[
+  {
+    "opponent": "North Texas",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+    "venue": "HOME",
+    "detail": "Bloomington, Ind. · Sep 5 · FOX",
+    "score": [
+      52,
+      16
+    ]
+  },
+  {
+    "opponent": "Howard",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858439",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+    "venue": "HOME",
+    "detail": "Bloomington, Ind. · Sep 12 · BTN",
+    "score": [
+      55,
+      0
+    ]
+  },
+  {
+    "opponent": "Western Kentucky",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858449",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
+    "venue": "HOME",
+    "detail": "Bloomington, Ind. · Sep 19 · Peacock",
+    "score": [
+      38,
+      0
+    ]
+  },
+  {
+    "opponent": "Northwestern",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858461",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+    "venue": "HOME",
+    "detail": "Bloomington, Ind. · Sep 25 · FOX",
+    "score": [
+      29,
+      23
+    ]
+  },
+  {
+    "opponent": "Rutgers",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858477",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "venue": "AWAY",
+    "detail": "Piscataway, N.J. · Oct 3 · BTN",
+    "score": [
+      47,
+      15
+    ]
+  },
+  {
+    "opponent": "Nebraska",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858481",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "venue": "AWAY",
+    "detail": "Lincoln, Neb. · Oct 10 · FOX",
+    "score": [
+      20,
+      17
+    ]
+  },
+  {
+    "opponent": "Ohio State",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858488",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "venue": "HOME",
+    "detail": "Bloomington, Ind. · Oct 17 · FOX",
+    "score": [
+      15,
+      19
+    ]
+  },
+  {
+    "opponent": "Michigan",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858496",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "venue": "AWAY",
+    "detail": "Ann Arbor, Mich. · Oct 24 · FOX",
+    "score": [
+      13,
+      6
+    ]
+  },
+  {
+    "opponent": "Minnesota",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858501",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "venue": "HOME",
+    "detail": "Bloomington, Ind. · Oct 31 · CBS",
+    "score": [
+      23,
+      16
+    ]
+  },
+  {
+    "opponent": "USC",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858518",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "venue": "HOME",
+    "detail": "Bloomington, Ind. · Nov 14 · CBS",
+    "score": [
+      27,
+      13
+    ]
+  },
+  {
+    "opponent": "Washington",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858535",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+    "venue": "AWAY",
+    "detail": "Seattle, Wash. · Nov 21 · Peacock",
+    "score": [
+      24,
+      27
+    ]
+  },
+  {
+    "opponent": "Purdue",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401858538",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+    "venue": "HOME",
+    "detail": "Bloomington, Ind. · Nov 28 · FS1",
+    "score": [
+      41,
+      14
+    ]
+  },
+  {
+    "opponent": "UCLA",
+    "url": "https://iuhoosiers.com/game-center/29217",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "venue": "NEUTRAL",
+    "detail": "Big Ten Championship · Lucas Oil Stadium · Dec. 5",
+    "score": [
+      31,
+      21
+    ]
+  }
+]

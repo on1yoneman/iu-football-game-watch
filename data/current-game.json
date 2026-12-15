@@ -1,0 +1,20 @@
+{
+  "opponent": "BYU",
+  "url": "https://iuhoosiers.com/game-center/29240",
+  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+  "venue": "AWAY",
+  "detail": "CFP First Round · Provo · Dec. 18 · ESPN",
+  "key": "2026-byu-playoff",
+  "date": "2026-12-18",
+  "dateLabel": "Dec. 18",
+  "kickoff": "2026-12-18T20:00:00-05:00",
+  "timeLabel": "8 PM ET",
+  "location": "LaVell Edwards Stadium · Provo, Utah",
+  "round": "CFP first round",
+  "network": "ESPN",
+  "seed": 8,
+  "indianaSeed": 9,
+  "opponentRecord": "10–2",
+  "preview": "editions/2026/byu-playoff.json",
+  "availability": "editions/2026/byu-availability.json"
+}

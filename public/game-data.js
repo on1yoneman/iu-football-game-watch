@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   try {
-    const response = await fetch('/snap-history.json', {cache:'no-store'});
+    const response = await fetch(document.body.dataset.ledger || '/snap-history.json', {cache:'no-store'});
     if (!response.ok) throw new Error('snap ledger unavailable');
     const data = await response.json();
     for (const unit of ['offense','defense']) {

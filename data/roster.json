@@ -1,0 +1,850 @@
+[
+  {
+    "id": "n0-Carson-Williams",
+    "n": 0,
+    "bio": "https://iuhoosiers.com/sports/football/roster/carson-williams/21043",
+    "name": "Carson Williams",
+    "position": "DB",
+    "detail": "3rd · Houston, Texas"
+  },
+  {
+    "id": "n1-Amare-Ferrell",
+    "n": 1,
+    "bio": "https://iuhoosiers.com/sports/football/roster/amare-ferrell/20932",
+    "name": "Amare Ferrell",
+    "position": "DB",
+    "detail": "4th · Lake City, Fla."
+  },
+  {
+    "id": "n1-Turbo-Richard",
+    "n": 1,
+    "bio": "https://iuhoosiers.com/sports/football/roster/turbo-richard/21044",
+    "name": "Turbo Richard",
+    "position": "RB",
+    "detail": "3rd · Charlotte, N.C."
+  },
+  {
+    "id": "n2-Byron-Baldwin-Jr",
+    "n": 2,
+    "bio": "https://iuhoosiers.com/sports/football/roster/byron-baldwin-jr/20907",
+    "name": "Byron Baldwin Jr.",
+    "position": "DB",
+    "detail": "2nd · Baltimore, Md."
+  },
+  {
+    "id": "n2-Grant-Wilson",
+    "n": 2,
+    "bio": "https://iuhoosiers.com/sports/football/roster/grant-wilson/20994",
+    "name": "Grant Wilson",
+    "position": "QB",
+    "detail": "7th · Arlington, Va."
+  },
+  {
+    "id": "n3-Jaylen-Bell",
+    "n": 3,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jaylen-bell/20912",
+    "name": "Jaylen Bell",
+    "position": "DB",
+    "detail": "2nd · Union, N.J."
+  },
+  {
+    "id": "n3-Kortez-Rupert",
+    "n": 3,
+    "bio": "https://iuhoosiers.com/sports/football/roster/kortez-rupert/21034",
+    "name": "Kortez Rupert",
+    "position": "WR",
+    "detail": "1st · East Saint Louis, Ill."
+  },
+  {
+    "id": "n4-Davion-Chandler",
+    "n": 4,
+    "bio": "https://iuhoosiers.com/sports/football/roster/davion-chandler/20923",
+    "name": "Davion Chandler",
+    "position": "WR",
+    "detail": "2nd · Indianapolis, Ind."
+  },
+  {
+    "id": "n4-AJ-Harris",
+    "n": 4,
+    "bio": "https://iuhoosiers.com/sports/football/roster/aj-harris/21045",
+    "name": "A.J. Harris",
+    "position": "DB",
+    "detail": "4th · Phenix City, Ala."
+  },
+  {
+    "id": "n5-Rolijah-Hardy",
+    "n": 5,
+    "bio": "https://iuhoosiers.com/sports/football/roster/rolijah-hardy/20940",
+    "name": "Rolijah Hardy",
+    "position": "LB",
+    "detail": "3rd · Lakeland, Fla."
+  },
+  {
+    "id": "n6-Lebron-Bond",
+    "n": 6,
+    "bio": "https://iuhoosiers.com/sports/football/roster/lebron-bond/20917",
+    "name": "Lebron Bond",
+    "position": "WR",
+    "detail": "2nd · Norfolk, Va."
+  },
+  {
+    "id": "n6-Preston-Zachman",
+    "n": 6,
+    "bio": "https://iuhoosiers.com/sports/football/roster/preston-zachman/21046",
+    "name": "Preston Zachman",
+    "position": "DB",
+    "detail": "7th · Elysburg, Pa."
+  },
+  {
+    "id": "n7-Shazz-Preston",
+    "n": 7,
+    "bio": "https://iuhoosiers.com/sports/football/roster/shazz-preston/21047",
+    "name": "Shazz Preston",
+    "position": "WR",
+    "detail": "5th · Saint James, La."
+  },
+  {
+    "id": "n7-Chiddi-Obiazor",
+    "n": 7,
+    "bio": "https://iuhoosiers.com/sports/football/roster/chiddi-obiazor/21048",
+    "name": "Chiddi Obiazor",
+    "position": "DL",
+    "detail": "4th · Eden Prairie, Minn."
+  },
+  {
+    "id": "n8-Tyler-Morris",
+    "n": 8,
+    "bio": "https://iuhoosiers.com/sports/football/roster/tyler-morris/20965",
+    "name": "Tyler Morris",
+    "position": "WR",
+    "detail": "5th · Bolingbrook, Ill."
+  },
+  {
+    "id": "n8-Josh-Burnham",
+    "n": 8,
+    "bio": "https://iuhoosiers.com/sports/football/roster/josh-burnham/21050",
+    "name": "Josh Burnham",
+    "position": "DL",
+    "detail": "5th · Traverse City, Mich."
+  },
+  {
+    "id": "n9-Lavar-Keys",
+    "n": 9,
+    "bio": "https://iuhoosiers.com/sports/football/roster/2026",
+    "name": "Lavar Keys",
+    "position": "WR",
+    "detail": "1st · Hyattsville, Md."
+  },
+  {
+    "id": "n9-Stephen-Daley",
+    "n": 9,
+    "bio": "https://iuhoosiers.com/sports/football/roster/stephen-daley/21370",
+    "name": "Stephen Daley",
+    "position": "DL",
+    "detail": "5th · Winchester, Va."
+  },
+  {
+    "id": "n10-Ryland-Gandy",
+    "n": 10,
+    "bio": "https://iuhoosiers.com/sports/football/roster/ryland-gandy/20935",
+    "name": "Ryland Gandy",
+    "position": "DB",
+    "detail": "5th · Buford, Ga."
+  },
+  {
+    "id": "n10-Josh-Hoover",
+    "n": 10,
+    "bio": "https://iuhoosiers.com/sports/football/roster/josh-hoover/21051",
+    "name": "Josh Hoover",
+    "position": "QB",
+    "detail": "5th · Heath, Texas"
+  },
+  {
+    "id": "n11-Nick-Marsh",
+    "n": 11,
+    "bio": "https://iuhoosiers.com/sports/football/roster/nick-marsh/21049",
+    "name": "Nick Marsh",
+    "position": "WR",
+    "detail": "3rd · Detroit, Mich."
+  },
+  {
+    "id": "n12-Jacob-Bell",
+    "n": 12,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jacob-bell/20911",
+    "name": "Jacob Bell",
+    "position": "QB",
+    "detail": "2nd · Naperville, Ill."
+  },
+  {
+    "id": "n12-Tobi-Osunsanmi",
+    "n": 12,
+    "bio": "https://iuhoosiers.com/sports/football/roster/tobi-osunsanmi/21052",
+    "name": "Tobi Osunsanmi",
+    "position": "DL",
+    "detail": "5th · Wichita, Kan."
+  },
+  {
+    "id": "n13-Quan-Sanks",
+    "n": 13,
+    "bio": "https://iuhoosiers.com/sports/football/roster/quan-sanks/21053",
+    "name": "Quan Sanks",
+    "position": "DB",
+    "detail": "3rd · Columbus, Ga."
+  },
+  {
+    "id": "n14-Maverick-Geske",
+    "n": 14,
+    "bio": "https://iuhoosiers.com/sports/football/roster/maverick-geske/20937",
+    "name": "Maverick Geske",
+    "position": "QB",
+    "detail": "2nd · Indianapolis, Ind."
+  },
+  {
+    "id": "n14-Kaiden-Turner",
+    "n": 14,
+    "bio": "https://iuhoosiers.com/sports/football/roster/kaiden-turner/20986",
+    "name": "Kaiden Turner",
+    "position": "LB",
+    "detail": "5th · Fayetteville, Ark."
+  },
+  {
+    "id": "n15-Nico-Radicic",
+    "n": 15,
+    "bio": "https://iuhoosiers.com/sports/football/roster/nico-radicic/20973",
+    "name": "Nico Radicic",
+    "position": "K",
+    "detail": "4th · Coppell, Texas"
+  },
+  {
+    "id": "n15-Tyler-Cherry",
+    "n": 15,
+    "bio": "https://iuhoosiers.com/sports/football/roster/tyler-cherry/21060",
+    "name": "Tyler Cherry",
+    "position": "QB",
+    "detail": "2nd · Greenwood, Ind."
+  },
+  {
+    "id": "n16-Jamar-Owens",
+    "n": 16,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jamar-owens/21033",
+    "name": "Jamar Owens",
+    "position": "DB",
+    "detail": "1st · Jonesboro, Ga."
+  },
+  {
+    "id": "n17-Daniel-Ndukwe",
+    "n": 17,
+    "bio": "https://iuhoosiers.com/sports/football/roster/daniel-ndukwe/20967",
+    "name": "Daniel Ndukwe",
+    "position": "DL",
+    "detail": "3rd · Lithonia, Ga."
+  },
+  {
+    "id": "n17-Jackson-Wasserstrom",
+    "n": 17,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jackson-wasserstrom/20996",
+    "name": "Jackson Wasserstrom",
+    "position": "WR",
+    "detail": "5th · Westfield, Ind."
+  },
+  {
+    "id": "n18-Parker-Elmore",
+    "n": 18,
+    "bio": "https://iuhoosiers.com/sports/football/roster/parker-elmore/21024",
+    "name": "Parker Elmore",
+    "position": "TE",
+    "detail": "1st · Columbus, Ind."
+  },
+  {
+    "id": "n18-Kellan-Wyatt",
+    "n": 18,
+    "bio": "https://iuhoosiers.com/sports/football/roster/kellan-wyatt/21372",
+    "name": "Kellan Wyatt",
+    "position": "DL",
+    "detail": "5th · Glen Burnie, Md."
+  },
+  {
+    "id": "n19-Zacharey-Smith",
+    "n": 19,
+    "bio": "https://iuhoosiers.com/sports/football/roster/zacharey-smith/20979",
+    "name": "Zacharey Smith",
+    "position": "DB",
+    "detail": "2nd · Union City, Ga."
+  },
+  {
+    "id": "n19-Billy-Gowers",
+    "n": 19,
+    "bio": "https://iuhoosiers.com/sports/football/roster/billy-gowers/21054",
+    "name": "Billy Gowers",
+    "position": "P",
+    "detail": "2nd · Melbourne, Australia"
+  },
+  {
+    "id": "n20-Sean-Cuono",
+    "n": 20,
+    "bio": "https://iuhoosiers.com/sports/football/roster/sean-cuono/20929",
+    "name": "Sean Cuono",
+    "position": "RB",
+    "detail": "2nd · Clearwater, Fla."
+  },
+  {
+    "id": "n20-Seaonta-Stewart-Jr",
+    "n": 20,
+    "bio": "https://iuhoosiers.com/sports/football/roster/seaonta-stewart-jr/20981",
+    "name": "Seaonta Stewart Jr.",
+    "position": "DB",
+    "detail": "2nd · Cincinnati, Ohio"
+  },
+  {
+    "id": "n21-Jacob-Savage",
+    "n": 21,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jacob-savage/21035",
+    "name": "Jacob Savage",
+    "position": "LB",
+    "detail": "1st · Union, Ky."
+  },
+  {
+    "id": "n22-Jamari-Sharpe",
+    "n": 22,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jamari-sharpe/20977",
+    "name": "Jamari Sharpe",
+    "position": "DB",
+    "detail": "5th · Miami, Fla."
+  },
+  {
+    "id": "n22-Jayreon-Campbell",
+    "n": 22,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jayreon-campbell/21023",
+    "name": "Jayreon Campbell",
+    "position": "RB",
+    "detail": "1st · Powder Springs, Ga."
+  },
+  {
+    "id": "n23-Henry-Ohlinger",
+    "n": 23,
+    "bio": "https://iuhoosiers.com/sports/football/roster/henry-ohlinger/21032",
+    "name": "Henry Ohlinger",
+    "position": "LB",
+    "detail": "1st · Columbus, Ohio"
+  },
+  {
+    "id": "n24-JaDyn-Williams",
+    "n": 24,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jadyn-williams/21041",
+    "name": "Ja'Dyn Williams",
+    "position": "LB",
+    "detail": "1st · Massillon, Ohio"
+  },
+  {
+    "id": "n25-DMontae-Tims",
+    "n": 25,
+    "bio": "https://iuhoosiers.com/sports/football/roster/dmontae-tims/21039",
+    "name": "D'Montae Tims",
+    "position": "DB",
+    "detail": "1st · Tampa, Fla."
+  },
+  {
+    "id": "n26-Cade-Kaiser",
+    "n": 26,
+    "bio": "https://iuhoosiers.com/sports/football/roster/cade-kaiser/20945",
+    "name": "Cade Kaiser",
+    "position": "WR",
+    "detail": "2nd · Batesville, Ind."
+  },
+  {
+    "id": "n26-Iosua-Stephens",
+    "n": 26,
+    "bio": "https://iuhoosiers.com/sports/football/roster/2026",
+    "name": "Iosua Stephens",
+    "position": "DB",
+    "detail": "2nd · Brownsburg, Ind."
+  },
+  {
+    "id": "n27-Kasmir-Hicks",
+    "n": 27,
+    "bio": "https://iuhoosiers.com/sports/football/roster/kasmir-hicks/21026",
+    "name": "Kasmir Hicks",
+    "position": "DB",
+    "detail": "1st · Indianapolis, Ind."
+  },
+  {
+    "id": "n28-Khobie-Martin",
+    "n": 28,
+    "bio": "https://iuhoosiers.com/sports/football/roster/khobie-martin/20957",
+    "name": "Khobie Martin",
+    "position": "RB",
+    "detail": "3rd · Fishers, Ind."
+  },
+  {
+    "id": "n29-Lee-Beebe-Jr",
+    "n": 29,
+    "bio": "https://iuhoosiers.com/sports/football/roster/lee-beebe-jr/20910",
+    "name": "Lee Beebe Jr.",
+    "position": "RB",
+    "detail": "5th · Montgomery, Ala."
+  },
+  {
+    "id": "n30-PJ-Nelson",
+    "n": 30,
+    "bio": "https://iuhoosiers.com/sports/football/roster/pj-nelson/20968",
+    "name": "PJ Nelson",
+    "position": "LB",
+    "detail": "2nd · Cincinnati, Ohio"
+  },
+  {
+    "id": "n31-Anthony-Chung",
+    "n": 31,
+    "bio": "https://iuhoosiers.com/sports/football/roster/anthony-chung/20924",
+    "name": "Anthony Chung",
+    "position": "DB",
+    "detail": "4th · Mequon, Wis."
+  },
+  {
+    "id": "n33-Garrett-Reese",
+    "n": 33,
+    "bio": "https://iuhoosiers.com/sports/football/roster/garrett-reese/20975",
+    "name": "Garrett Reese",
+    "position": "DB",
+    "detail": "2nd · Chicago, Ill."
+  },
+  {
+    "id": "n34-Jeff-Utzinger",
+    "n": 34,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jeff-utzinger/20988",
+    "name": "Jeff Utzinger",
+    "position": "LB",
+    "detail": "5th · Carmel, Ind."
+  },
+  {
+    "id": "n35-Paddy-McAteer",
+    "n": 35,
+    "bio": "https://iuhoosiers.com/sports/football/roster/paddy-mcateer/21055",
+    "name": "Paddy McAteer",
+    "position": "K",
+    "detail": "5th · Mullaghbawn, Ireland"
+  },
+  {
+    "id": "n36-Clay-Conner",
+    "n": 36,
+    "bio": "https://iuhoosiers.com/sports/football/roster/clay-conner/20926",
+    "name": "Clay Conner",
+    "position": "DB",
+    "detail": "4th · Boonville, Ind."
+  },
+  {
+    "id": "n37-Heath-Kizer",
+    "n": 37,
+    "bio": "https://iuhoosiers.com/sports/football/roster/heath-kizer/20949",
+    "name": "Heath Kizer",
+    "position": "DB",
+    "detail": "3rd · Indianapolis, Ind."
+  },
+  {
+    "id": "n38-Kaden-McConnell",
+    "n": 38,
+    "bio": "https://iuhoosiers.com/sports/football/roster/kaden-mcconnell/20960",
+    "name": "Kaden McConnell",
+    "position": "LB",
+    "detail": "3rd · Greenwood, Ind."
+  },
+  {
+    "id": "n39-Trevor-Gibbs",
+    "n": 39,
+    "bio": "https://iuhoosiers.com/sports/football/roster/trevor-gibbs/21025",
+    "name": "Trevor Gibbs",
+    "position": "TE",
+    "detail": "1st · Crown Point, Ind."
+  },
+  {
+    "id": "n40-Quentin-Clark",
+    "n": 40,
+    "bio": "https://iuhoosiers.com/sports/football/roster/quentin-clark/20925",
+    "name": "Quentin Clark",
+    "position": "DL",
+    "detail": "3rd · Dexter, Ga."
+  },
+  {
+    "id": "n41-Keishaun-Calhoun",
+    "n": 41,
+    "bio": "https://iuhoosiers.com/sports/football/roster/keishaun-calhoun/20922",
+    "name": "Keishaun Calhoun",
+    "position": "DL",
+    "detail": "2nd · Groveport, Ohio"
+  },
+  {
+    "id": "n42-Kevontay-Hugan",
+    "n": 42,
+    "bio": "https://iuhoosiers.com/sports/football/roster/kevontay-hugan/21028",
+    "name": "Kevontay Hugan",
+    "position": "DL",
+    "detail": "1st · Sarasota, Fla."
+  },
+  {
+    "id": "n43-Bryce-Taylor",
+    "n": 43,
+    "bio": "https://iuhoosiers.com/sports/football/roster/bryce-taylor/20983",
+    "name": "Bryce Taylor",
+    "position": "K",
+    "detail": "2nd · Bloomington, Ind."
+  },
+  {
+    "id": "n44-Amari-Kamara",
+    "n": 44,
+    "bio": "https://iuhoosiers.com/sports/football/roster/amari-kamara/20946",
+    "name": "Amari Kamara",
+    "position": "LB",
+    "detail": "2nd · Ashburn, Va."
+  },
+  {
+    "id": "n45-Lincoln-Murff",
+    "n": 45,
+    "bio": "https://iuhoosiers.com/sports/football/roster/lincoln-murff/20966",
+    "name": "Lincoln Murff",
+    "position": "DB",
+    "detail": "4th · Indianapolis, Ind."
+  },
+  {
+    "id": "n46-Isaiah-Jones",
+    "n": 46,
+    "bio": "https://iuhoosiers.com/sports/football/roster/isaiah-jones/20943",
+    "name": "Isaiah Jones",
+    "position": "LB",
+    "detail": "5th · London, Ohio"
+  },
+  {
+    "id": "n47-Jackson-Tolle",
+    "n": 47,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jackson-tolle/21042",
+    "name": "Jackson Tolle",
+    "position": "LS",
+    "detail": "1st · Fishers, Ind."
+  },
+  {
+    "id": "n50-Jhrevious-Hall",
+    "n": 50,
+    "bio": "https://iuhoosiers.com/sports/football/roster/jhrevious-hall/20939",
+    "name": "Jhrevious Hall",
+    "position": "DL",
+    "detail": "2nd · Columbia, Tenn."
+  },
+  {
+    "id": "n51-Kyler-Garcia",
+    "n": 51,
+    "bio": "https://iuhoosiers.com/sports/football/roster/kyler-garcia/20936",
+    "name": "Kyler Garcia",
+    "position": "OL",
+    "detail": "2nd · Nashville, Tenn."
+  },
+  {
+    "id": "n52-Clayton-Allen",
+    "n": 52,
+    "bio": "https://iuhoosiers.com/sports/football/roster/clayton-allen/20905",
+    "name": "Clayton Allen",
+    "position": "LB",
+    "detail": "4th · Fishers, Ind."
+  },
+  {
+    "id": "n55-Rodney-White",
+    "n": 55,
+    "bio": "https://iuhoosiers.com/sports/football/roster/rodney-white/21040",
+    "name": "Rodney White",
+    "position": "DL",
+    "detail": "1st · Baltimore, Md."
+  },
+  {
+    "id": "n55-Drew-Clausen",
+    "n": 55,
+    "bio": "https://iuhoosiers.com/sports/football/roster/drew-clausen/21056",
+    "name": "Drew Clausen",
+    "position": "LS",
+    "detail": "6th · Grimes, Iowa"
+  },
+  {
+    "id": "n56-Joe-Brunner",
+    "n": 56,
+    "bio": "https://iuhoosiers.com/sports/football/roster/joe-brunner/21057",
+    "name": "Joe Brunner",
+    "position": "OL",
+    "detail": "5th · Whitefish Bay, Wis."
+  },
+  {
+    "id": "n57-Sam-Lindsey",
+    "n": 57,
+    "bio": "https://iuhoosiers.com/sports/football/roster/sam-lindsey/20954",
+    "name": "Sam Lindsey",
+    "position": "LS",
+    "detail": "4th · Lilburn, Ga."
+  },
+  {
+    "id": "n60-CJ-Scifres",
+    "n": 60,
+    "bio": "https://iuhoosiers.com/sports/football/roster/cj-scifres/21036",
+    "name": "CJ Scifres",
+    "position": "OL",
+    "detail": "1st · Bargersville, Ind."
+  },
+  {
+    "id": "n61-Baylor-Wilkin",
+    "n": 61,
+    "bio": "https://iuhoosiers.com/sports/football/roster/baylor-wilkin/20992",
+    "name": "Baylor Wilkin",
+    "position": "OL",
+    "detail": "2nd · Van Buren, Ohio"
+  },
+  {
+    "id": "n62-Drew-Evans",
+    "n": 62,
+    "bio": "https://iuhoosiers.com/sports/football/roster/drew-evans/20931",
+    "name": "Drew Evans",
+    "position": "OL",
+    "detail": "5th · Fort Atkinson, Wis."
+  },
+  {
+    "id": "n64-Chance-Johnson",
+    "n": 64,
+    "bio": "https://iuhoosiers.com/sports/football/roster/chance-johnson/20942",
+    "name": "Chance Johnson",
+    "position": "OL",
+    "detail": "2nd · Jeffersonville, Ind."
+  },
+  {
+    "id": "n65-Carter-Smith",
+    "n": 65,
+    "bio": "https://iuhoosiers.com/sports/football/roster/carter-smith/20978",
+    "name": "Carter Smith",
+    "position": "OL",
+    "detail": "5th · Powell, Ohio"
+  },
+  {
+    "id": "n66-Evan-Parker",
+    "n": 66,
+    "bio": "https://iuhoosiers.com/sports/football/roster/evan-parker/20970",
+    "name": "Evan Parker",
+    "position": "OL",
+    "detail": "2nd · Carmel, Ind."
+  },
+  {
+    "id": "n70-Austin-Leibfried",
+    "n": 70,
+    "bio": "https://iuhoosiers.com/sports/football/roster/austin-leibfried/20953",
+    "name": "Austin Leibfried",
+    "position": "OL",
+    "detail": "3rd · Mount Horeb, Wis."
+  },
+  {
+    "id": "n71-Ben-Novak",
+    "n": 71,
+    "bio": "https://iuhoosiers.com/sports/football/roster/ben-novak/21031",
+    "name": "Ben Novak",
+    "position": "OL",
+    "detail": "1st · Crown Point, Ind."
+  },
+  {
+    "id": "n72-Adedamola-Ajani",
+    "n": 72,
+    "bio": "https://iuhoosiers.com/sports/football/roster/adedamola-ajani/20904",
+    "name": "Adedamola Ajani",
+    "position": "OL",
+    "detail": "3rd · Indianapolis, Ind."
+  },
+  {
+    "id": "n73-Luke-Graham",
+    "n": 73,
+    "bio": "https://iuhoosiers.com/sports/football/roster/2026",
+    "name": "Luke Graham",
+    "position": "OL",
+    "detail": "1st · Pendleton, Ind."
+  },
+  {
+    "id": "n74-Bray-Lynch",
+    "n": 74,
+    "bio": "https://iuhoosiers.com/sports/football/roster/bray-lynch/20955",
+    "name": "Bray Lynch",
+    "position": "OL",
+    "detail": "5th · Austin, Texas"
+  },
+  {
+    "id": "n75-Sam-Simpson",
+    "n": 75,
+    "bio": "https://iuhoosiers.com/sports/football/roster/sam-simpson/21037",
+    "name": "Sam Simpson",
+    "position": "OL",
+    "detail": "1st · River Falls, Wis."
+  },
+  {
+    "id": "n76-Kenton-Mondeau",
+    "n": 76,
+    "bio": "https://iuhoosiers.com/sports/football/roster/2026",
+    "name": "Kenton Mondeau",
+    "position": "OL",
+    "detail": "1st · Eau Claire, Wis."
+  },
+  {
+    "id": "n77-Matt-Marek",
+    "n": 77,
+    "bio": "https://iuhoosiers.com/sports/football/roster/matt-marek/20956",
+    "name": "Matt Marek",
+    "position": "OL",
+    "detail": "2nd · Orland Park, Ill."
+  },
+  {
+    "id": "n78-Prescott-Horvath",
+    "n": 78,
+    "bio": "https://iuhoosiers.com/sports/football/roster/2026",
+    "name": "Prescott Horvath",
+    "position": "OL",
+    "detail": "1st · Mishawaka, Ind."
+  },
+  {
+    "id": "n80-Charlie-Becker",
+    "n": 80,
+    "bio": "https://iuhoosiers.com/sports/football/roster/charlie-becker/20909",
+    "name": "Charlie Becker",
+    "position": "WR",
+    "detail": "3rd · Nashville, Tenn."
+  },
+  {
+    "id": "n81-Jaidon-Van-Pelt",
+    "n": 81,
+    "bio": "https://iuhoosiers.com/sports/football/roster/2026",
+    "name": "Jaidon Van Pelt",
+    "position": "WR",
+    "detail": "1st · Fort Wayne, Ind."
+  },
+  {
+    "id": "n82-Myles-Kendrick",
+    "n": 82,
+    "bio": "https://iuhoosiers.com/sports/football/roster/myles-kendrick/20948",
+    "name": "Myles Kendrick",
+    "position": "WR",
+    "detail": "2nd · Jacksonville, Fla."
+  },
+  {
+    "id": "n83-Hunter-Stroud",
+    "n": 83,
+    "bio": "https://iuhoosiers.com/sports/football/roster/hunter-stroud/20982",
+    "name": "Hunter Stroud",
+    "position": "WR",
+    "detail": "2nd · Martinsville, Ind."
+  },
+  {
+    "id": "n84-Blake-Thiry",
+    "n": 84,
+    "bio": "https://iuhoosiers.com/sports/football/roster/blake-thiry/20984",
+    "name": "Blake Thiry",
+    "position": "TE",
+    "detail": "2nd · Prairie Du Chien, Wis."
+  },
+  {
+    "id": "n85-Andrew-Barker",
+    "n": 85,
+    "bio": "https://iuhoosiers.com/sports/football/roster/andrew-barker/20908",
+    "name": "Andrew Barker",
+    "position": "TE",
+    "detail": "2nd · Kokomo, Ind."
+  },
+  {
+    "id": "n86-Bruno-Massel-IV",
+    "n": 86,
+    "bio": "https://iuhoosiers.com/sports/football/roster/bruno-massel-iv/20958",
+    "name": "Bruno Massel IV",
+    "position": "WR",
+    "detail": "2nd · Elmhurst, Ill."
+  },
+  {
+    "id": "n87-PJ-MacFarlane",
+    "n": 87,
+    "bio": "https://iuhoosiers.com/sports/football/roster/2026",
+    "name": "PJ MacFarlane",
+    "position": "TE",
+    "detail": "1st · Liberty Township, Ohio"
+  },
+  {
+    "id": "n88-Brock-Schott",
+    "n": 88,
+    "bio": "https://iuhoosiers.com/sports/football/roster/brock-schott/21058",
+    "name": "Brock Schott",
+    "position": "TE",
+    "detail": "2nd · Fort Wayne, Ind."
+  },
+  {
+    "id": "n90-Josh-Placzek",
+    "n": 90,
+    "bio": "https://iuhoosiers.com/sports/football/roster/josh-placzek/20971",
+    "name": "Josh Placzek",
+    "position": "K",
+    "detail": "3rd · Carmel, Ind."
+  },
+  {
+    "id": "n90-Joe-Hjelle",
+    "n": 90,
+    "bio": "https://iuhoosiers.com/sports/football/roster/joe-hjelle/21059",
+    "name": "Joe Hjelle",
+    "position": "DL",
+    "detail": "5th · Decorah, Iowa"
+  },
+  {
+    "id": "n91-Blake-Smythe",
+    "n": 91,
+    "bio": "https://iuhoosiers.com/sports/football/roster/blake-smythe/21038",
+    "name": "Blake Smythe",
+    "position": "DL",
+    "detail": "1st · Trafalgar, Ind."
+  },
+  {
+    "id": "n92-Gabe-Hill",
+    "n": 92,
+    "bio": "https://iuhoosiers.com/sports/football/roster/gabe-hill/21027",
+    "name": "Gabe Hill",
+    "position": "DL",
+    "detail": "1st · Naperville, Ill."
+  },
+  {
+    "id": "n93-Quinn-Warren",
+    "n": 93,
+    "bio": "https://iuhoosiers.com/sports/football/roster/quinn-warren/20990",
+    "name": "Quinn Warren",
+    "position": "K",
+    "detail": "3rd · Indianapolis, Ind."
+  },
+  {
+    "id": "n93-Ronelle-Johnson",
+    "n": 93,
+    "bio": "https://iuhoosiers.com/sports/football/roster/ronelle-johnson/21029",
+    "name": "Ronelle Johnson",
+    "position": "DL",
+    "detail": "1st · Kansas City, Mo."
+  },
+  {
+    "id": "n95-Tyrique-Tucker",
+    "n": 95,
+    "bio": "https://iuhoosiers.com/sports/football/roster/tyrique-tucker/20985",
+    "name": "Tyrique Tucker",
+    "position": "DL",
+    "detail": "5th · Norfolk, Va."
+  },
+  {
+    "id": "n97-Mario-Landino",
+    "n": 97,
+    "bio": "https://iuhoosiers.com/sports/football/roster/mario-landino/20951",
+    "name": "Mario Landino",
+    "position": "DL",
+    "detail": "3rd · Macungie, Pa."
+  },
+  {
+    "id": "n98-Cam-McHaney",
+    "n": 98,
+    "bio": "https://iuhoosiers.com/sports/football/roster/cam-mchaney/21030",
+    "name": "Cam McHaney",
+    "position": "DL",
+    "detail": "1st · Indianapolis, Ind."
+  },
+  {
+    "id": "n99-Tyrone-Burrus-Jr",
+    "n": 99,
+    "bio": "https://iuhoosiers.com/sports/football/roster/tyrone-burrus-jr/20921",
+    "name": "Tyrone Burrus Jr.",
+    "position": "DL",
+    "detail": "2nd · Indianapolis, Ind."
+  }
+]
