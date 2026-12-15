@@ -23,14 +23,22 @@
   check('Roster fields and bio targets',roster.length>=80 && roster.every(r=>/^\d+$/.test(r.querySelector('.number')?.textContent)&&r.querySelector('.pname a[href]')&&/^(DB|DL|LB|LS|K|P|QB|RB|OL|TE|WR)$/.test(r.querySelector('.ppos')?.textContent)));
   check('Roster cards are siblings',roster.every(r=>!r.querySelector('.player-row')));
   const ids=all('[id]').map(e=>e.id);check('Unique IDs',new Set(ids).size===ids.length);
-  const names=all('.opponent-watch .note strong');check('Current watchlist only',value('#opponent-watch-title').includes(cfg.opponent)&&names.length>=4&&names.length===cfg.watch.length&&cfg.watch.every(n=>names.some(e=>e.textContent.includes(n))));
+  const names=all('#preview .opponent-watch .note strong');check('Current watchlist only',value('#opponent-watch-title').includes(cfg.opponent)&&names.length>=4&&names.length===cfg.watch.length&&cfg.watch.every(n=>names.some(e=>e.textContent.includes(n))));
   const reports=q=>all(q+' .note').map(e=>e.textContent);
   check('Latest report matches current display',JSON.stringify(reports('#injuries'))===JSON.stringify(cfg.availability));
   check('Initial report preserved in historical update',JSON.stringify(reports('#availability-impact-update'))===JSON.stringify(cfg.initialAvailability));
   check('Latest report provenance and separate update', document.querySelector('#injuries')?.dataset.reportStage===cfg.reportStage && document.querySelector('#injuries')?.dataset.reportDate===cfg.reportDate && !!document.querySelector('#latest-availability-update a[href]') && !document.querySelector('#original-feature #latest-availability-update'));
-  check('Dated separate impact update',value('#availability-impact-update').includes('Dec. 2') && !document.querySelector('#original-feature #availability-impact-update'));
+  const update=document.querySelector('#latest-availability-update');
+  check('Dated separate impact update',!!update && /[A-Z][a-z]{2}\. \d+/.test(update.textContent) &&
+    !document.querySelector('#original-feature #latest-availability-update'));
+  check('Pending report does not inherit historical statuses',cfg.reportStage!=='pending' ||
+    (cfg.availability.length===0 && !document.querySelector('#injuries .availability-player') &&
+     value('#injuries .availability-meta').includes('not verified')));
   check('Original tactical feature',value('#original-feature').split(/\s+/).length>400);
-  check('Forecast reproduces both totals',[[32,17,33.5,12.9],[29.2,13.8,29.7,10.6]].every(([a,b,c,d])=>value('#forecast').includes((.6*(a+b)/2+.4*(c+d)/2).toFixed(2))));
+  const projections=(cfg.forecast || []).map(x=>.6*(x.scored+x.allowed)/2+.4*(x.adjOff+x.adjDef)/2+x.home);
+  check('Forecast reproduces both totals',projections.length===2 &&
+    projections.every(n=>value('#forecast').includes(n.toFixed(2))) &&
+    projections.every((n,i)=>value('#forecast h2').includes(cfg.forecast[i].team+' '+Math.round(n))));
   check('No legacy weekly scripts',!document.querySelector('script[src*="weekly-update"],script[src*="week3-update"]'));
   try {
     const ledger=await (await fetch('/snap-history.json')).json();
